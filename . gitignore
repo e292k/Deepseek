@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+node_modules/
+nightshift.db
+nightshift.db-shm
+nightshift.db-wal
+uploads/
+.env
+EOF
